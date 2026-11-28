@@ -562,6 +562,85 @@ FighterPreset PVP_DM_Mario_Sticky < uid=D7AA725759D62DFA0000000001000007 >
 	}
 }
 
+FighterPreset PVP_DM_Mario_Preset8 < uid=D6AA725759D355D20000052E8954F380 >
+{
+	myDescriptor = Descriptor_PVP_DM_Mario_Preset8
+	myFighterSetup < uid=D7AA725759D62DFA0000000001000008 >
+	{
+		myRank Rank0
+		myMoveAbility Core1
+		myPrimaryWeaponAvailable TRUE
+		myPrimaryWeaponId Weapon1
+		mySecondaryWeaponAvailable TRUE
+		mySecondaryWeaponId Weapon1
+		myPrimaryTechniqueAvailable TRUE
+		mySecondaryTechniqueAvailable TRUE
+	}
+	mySkillTreeSetup
+	{
+		SkillState PVP_DM_SKL_Mario_DashDamage
+		{
+			mySkillBonusID < uid=D6AA725759D4B19300000010DA0BF3F0 > = PVP_DM_SKL_Mario_DashDamage
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Mario_TeamJumpCleanse
+		{
+			mySkillBonusID < uid=D6AA725759D4B23C00000011DFAED516 > = PVP_DM_SKL_Mario_TeamJumpCleanse
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Mario_StompRadius
+		{
+			mySkillBonusID < uid=D6AA725759D4B23C00000012654C6D87 > = PVP_DM_SKL_Mario_StompRadius
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Mario_StompDamage
+		{
+			mySkillBonusID < uid=D6AA725759D4B23C0000001355EFEF29 > = PVP_DM_SKL_Mario_StompDamage
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Mario_ReactNumber
+		{
+			mySkillBonusID < uid=D6AA725759D4B3DB00000014D0FE0217 > = PVP_DM_SKL_Mario_ReactNumber
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Mario_ReactDamage
+		{
+			mySkillBonusID < uid=D6AA725759D4B3DB0000001579517B7B > = PVP_DM_SKL_Mario_ReactDamage
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Mario_ReactCooldown
+		{
+			mySkillBonusID < uid=D6AA725759D4B3DB000000167F770183 > = PVP_DM_SKL_Mario_ReactCooldown
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Mario_EmpowerCooldown
+		{
+			mySkillBonusID < uid=D6AA725759D4B3DB0000001755CB3FE3 > = PVP_DM_SKL_Mario_EmpowerCooldown
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Mario_EmpowerRadius
+		{
+			mySkillBonusID < uid=D6AA725759D4B3DB00000018750561F7 > = PVP_DM_SKL_Mario_EmpowerRadius
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Mario_EmpowerIncrement
+		{
+			mySkillBonusID < uid=D6AA725759D4B3DB00000019877D468F > = PVP_DM_SKL_Mario_EmpowerIncrement
+			mySkillLevel 0
+		}
+		SkillState SecondaryWeaponUnlock
+		{
+			mySkillBonusID < uid=D6AA725759D74CD500000010B73069A3 > = PVP_DM_SKL_Mario_Melee
+			mySkillLevel 0
+		}
+		SkillState SecondaryTechniqueUnlock
+		{
+			mySkillBonusID < uid=D6AA725759D74CD5000000119C291FB0 > = PVP_DM_SKL_Mario_Empower
+			mySkillLevel 0
+		}
+	}
+}
+
 FighterPreset PVP_DM_RabbidsLuigi_Preset1 < uid=D6AA725759D62DFA00000010EA102A5E >
 {
 	myDescriptor = Descriptor_PVP_DM_RabbidsLuigi_Preset1
