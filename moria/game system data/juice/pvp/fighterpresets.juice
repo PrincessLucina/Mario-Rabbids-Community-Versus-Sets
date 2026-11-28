@@ -562,10 +562,10 @@ FighterPreset PVP_DM_Mario_Sticky < uid=D7AA725759D62DFA0000000001000007 >
 	}
 }
 
-FighterPreset PVP_DM_Mario_Preset8 < uid=D6AA725759D355D20000052E8954F380 >
+FighterPreset PVP_DM_Mario_Preset8 < uid=D7AA725759D62DFA0000000001000008 >
 {
-	myDescriptor = Descriptor_PVP_DM_Mario_Preset8
-	myFighterSetup < uid=D7AA725759D62DFA0000000001000008 >
+    myDescriptor = Descriptor_PVP_DM_Mario_Preset8
+    myFighterSetup < uid=D6AA725759D62DFA0000004F8A31C2B7 >
 	{
 		myRank Rank0
 		myMoveAbility Core1
@@ -4631,6 +4631,7 @@ GameModeFighterPresets GameMode_Deathmatch
 			FighterPreset Preset5 < uid=D6AA725759D355D20000053129BDE038 > = PVP_DM_Mario_Preset5
 			FighterPreset Preset6 < uid=D6AA725759D355D200000532075BDE7C > = PVP_DM_Mario_Preset6
 			FighterPreset Preset7 < uid=D7AA725759D62DFA0000000001000007 > = PVP_DM_Mario_Sticky
+			FighterPreset Preset8 < uid=D6AA725759D355D200000530E5C2DC6D > = PVP_DM_Mario_Preset8
 		}
 		FighterPresetsList PVP_DM_RabbidsPeach
 		{
