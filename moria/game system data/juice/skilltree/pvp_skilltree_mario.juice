@@ -459,6 +459,14 @@ Skill PVP_DM_SKL_Mario_ReactDamage < uid=D6AA725759CD2BFB000001415D6DA046 >
 				myPrimary_TechniqueDamage 0.5
 			}
 		}
+		Step Preset4
+		{
+			myBonus
+			{
+				myPrimary_TechniqueDamage 0.7
+			}
+		}
+
 	}
 	myDescriptor : Descriptor_SKL_Mario_ReactDamage
 	{
@@ -572,6 +580,13 @@ Skill PVP_DM_SKL_Mario_EmpowerRadius < uid=D6AA725759CD2BFB000001474D83B737 >
 				mySecondary_TechniqueRadius 21
 			}
 		}
+		Step Preset4
+		{
+			myBonus
+			{
+				mySecondary_TechniqueRadius 1
+			}
+		}
 	}
 	myDescriptor : Descriptor_SKL_Mario_EmpowerRadius
 	{
@@ -603,6 +618,13 @@ Skill PVP_DM_SKL_Mario_EmpowerIncrement < uid=D6AA725759CD2BFB00000149823281F6 >
 			myBonus
 			{
 				myEmpowerDamage 0.3
+			}
+		}
+		Step Preset4
+		{
+			myBonus
+			{
+				myEmpowerDamage 0.7
 			}
 		}
 	}

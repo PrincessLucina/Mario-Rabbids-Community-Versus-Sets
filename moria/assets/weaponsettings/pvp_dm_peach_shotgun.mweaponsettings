@@ -235,5 +235,33 @@ ListWeaponSettings PVP_DM_Peach_Shotguns
 		myBulletParameters < uid=8297F7EA59D646AF0000003D4E1B4924 > = BulletParameters_ShotgunCone
 		myVersionInfoConditions < uid=8297F7EA59D646AF0000003EFD8F0C1D > = VER_Retail
 	}
+	WeaponSettings Peach_Shotgun_Preset9
+	{
+		myGraphObject "moria/graph objects/weapon/wpn_shotgun_peach_10.mgraphobject"
+		myEquipmentDescriptor = Descriptor_Peach_Shotgun_10
+		myWeaponCategory Shotgun
+		myUnlockState Owned
+		myUnlockDescriptor = NULLREFERENCE
+		myPrice
+		{
+			myCurrencyAmount 0
+		}
+		myAttackLevels = AttackLevels_Shotgun
+		myAttackParameters < uid=8297F7EA59D4BA75000002385807954B > : AttackParameters_Shotgun
+		{
+			myDamageBase 20
+			myDamageMin 0
+			myDamageMax 0
+			myHitChance 0
+			mySuperChance 100
+			mySuperDamageMod 1.0
+		}
+		myBonus1 = SideEffect_Burn
+		myBonus2 = NULLREFERENCE
+		myBonus3 = NULLREFERENCE
+		myAdvantage < uid=8297F7EA59D4BA7500000239C4FC7D66 > = NULLREFERENCE
+		myBulletParameters < uid=8297F7EA59D4BA750000023A7588B99F > = BulletParameters_ShotgunCone
+		myVersionInfoConditions < uid=8297F7EA59D4BA750000023B3C21EBC3 > = VER_Retail
+	}
 }
 

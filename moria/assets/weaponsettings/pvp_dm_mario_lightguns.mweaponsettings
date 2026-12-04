@@ -123,5 +123,62 @@ ListWeaponSettings PVP_DM_Mario_Lightguns
 		myBulletParameters < uid=8297F7EA59D62B2A000000DEA9890D4F > = BulletParameters_Lightgun
 		myVersionInfoConditions < uid=8297F7EA59D62B2A000000DF4953F633 > = VER_Retail
 	}
+	WeaponSettings Mario_Lightgun_8
+	{
+		myGraphObject "moria/graph objects/weapon/wpn_lightgun_mario_03.mgraphobject"
+		myEquipmentDescriptor = Descriptor_Mario_Lightgun_4
+		myWeaponCategory Lightgun
+		myUnlockState Owned
+		myUnlockDescriptor = NULLREFERENCE
+		myPrice
+		{
+			myCurrencyAmount 0
+		}
+		myAttackLevels = AttackLevels_Lightgun
+		myAttackParameters < uid=D7AA725759E8BCDD0000000001000008 > : AttackParameters_Lightgun
+		{
+			myDamageBase 40
+			myDamageMin -5
+			myDamageMax 5
+			myHitChance 50.0
+			mySuperChance 50.0
+			mySuperDamageMod 0.2
+		}
+		myBonus1 = SideEffect_Ink
+		myBonus2 = NULLREFERENCE
+		myBonus3 = NULLREFERENCE
+		myAdvantage < uid=D6AA725759CD22DC000000BF441FF4B2 > = NULLREFERENCE
+		myBulletParameters < uid=D6AA725759CD22DC000000C0A2EE17D1 > = BulletParameters_Lightgun
+		myVersionInfoConditions < uid=D6AA725759CD22DC000000C177DA7B7E > = VER_Retail
+	}
+	WeaponSettings Mario_Lightgun_9
+	{
+		myGraphObject "moria/graph objects/weapon/wpn_lightgun_mario_03.mgraphobject"
+		myEquipmentDescriptor = Descriptor_Mario_Lightgun_4
+		myWeaponCategory Lightgun
+		myUnlockState Owned
+		myUnlockDescriptor = NULLREFERENCE
+		myPrice
+		{
+			myCurrencyAmount 0
+		}
+		myAttackLevels = AttackLevels_Lightgun
+		myAttackParameters < uid=D7AA725759E8BCDD0000000001000009 > : AttackParameters_Lightgun
+		{
+			myDamageBase 35
+			myDamageMin -5
+			myDamageMax 5
+			myHitChance 50.0
+			mySuperChance 50.0
+			mySuperDamageMod 0.2
+		}
+		myBonus1 = SideEffect_Honey
+		myBonus2 = NULLREFERENCE
+		myBonus3 = NULLREFERENCE
+		myAdvantage < uid=D6AA725759CD22DC000000BF441FF4B2 > = NULLREFERENCE
+		myBulletParameters < uid=D6AA725759CD22DC000000C0A2EE17D1 > = BulletParameters_Lightgun
+		myVersionInfoConditions < uid=D6AA725759CD22DC000000C177DA7B7E > = VER_Retail
+	}
+
 }
 

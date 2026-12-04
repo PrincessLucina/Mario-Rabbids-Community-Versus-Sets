@@ -52,6 +52,32 @@ InfoCardSlotComparisonList ComparisonList_PVP_DM_Mario_Sticky
 	ComparisonValue SECONDARYTECHNIQUE Better
 }
 
+InfoCardSlotComparisonList ComparisonList_PVP_DM_Mario_8
+{
+	ComparisonValue HP Same
+	ComparisonValue DASH Same
+	ComparisonValue TEAMJUMP Better
+	ComparisonValue PRIMARYWEAPON Better
+	ComparisonValue SECONDARYWEAPON Worst
+	ComparisonValue PRIMARYWEAPONSIDEEFFECT Same
+	ComparisonValue SECONDARYWEAPONSIDEEFFECT Better
+	ComparisonValue PRIMARYTECHNIQUE Worst
+	ComparisonValue SECONDARYTECHNIQUE Better
+}
+
+InfoCardSlotComparisonList ComparisonList_PVP_DM_Mario_9
+{
+	ComparisonValue HP Same
+	ComparisonValue DASH Same
+	ComparisonValue TEAMJUMP Same
+	ComparisonValue PRIMARYWEAPON Same
+	ComparisonValue SECONDARYWEAPON Better
+	ComparisonValue PRIMARYWEAPONSIDEEFFECT Same
+	ComparisonValue SECONDARYWEAPONSIDEEFFECT Same
+	ComparisonValue PRIMARYTECHNIQUE Worst
+	ComparisonValue SECONDARYTECHNIQUE Better
+}
+
 InfoCardSlotComparisonList ComparisonList_PVP_DM_RabbidsLuigi_Preset1
 {
 	ComparisonValue HP Same
@@ -234,6 +260,19 @@ InfoCardSlotComparisonList ComparisonList_PVP_DM_Luigi_Preset_TechDemo
 	ComparisonValue SECONDARYTECHNIQUE Better
 }
 
+InfoCardSlotComparisonList ComparisonList_PVP_DM_Luigi_Preset8
+{
+	ComparisonValue HP Same
+	ComparisonValue DASH Worst
+	ComparisonValue TEAMJUMP Same
+	ComparisonValue PRIMARYWEAPON Same
+	ComparisonValue SECONDARYWEAPON Same
+	ComparisonValue PRIMARYWEAPONSIDEEFFECT Same
+	ComparisonValue SECONDARYWEAPONSIDEEFFECT Same
+	ComparisonValue PRIMARYTECHNIQUE Worst
+	ComparisonValue SECONDARYTECHNIQUE Better
+}
+
 InfoCardSlotComparisonList ComparisonList_PVP_DM_RabbidsMario_Preset1
 {
 	ComparisonValue HP Same
@@ -271,6 +310,19 @@ InfoCardSlotComparisonList ComparisonList_PVP_DM_RabbidsMario_Preset3
 	ComparisonValue SECONDARYWEAPONSIDEEFFECT Better
 	ComparisonValue PRIMARYTECHNIQUE Better
 	ComparisonValue SECONDARYTECHNIQUE Worst
+}
+
+InfoCardSlotComparisonList ComparisonList_PVP_DM_RabbidsMario_Preset7
+{
+	ComparisonValue HP Same
+	ComparisonValue DASH Worst
+	ComparisonValue TEAMJUMP Same
+	ComparisonValue PRIMARYWEAPON Same
+	ComparisonValue SECONDARYWEAPON Same
+	ComparisonValue PRIMARYWEAPONSIDEEFFECT Same
+	ComparisonValue SECONDARYWEAPONSIDEEFFECT Better
+	ComparisonValue PRIMARYTECHNIQUE Better
+	ComparisonValue SECONDARYTECHNIQUE Same
 }
 
 InfoCardSlotComparisonList ComparisonList_PVP_DM_Peach_Preset1
@@ -323,6 +375,19 @@ InfoCardSlotComparisonList ComparisonList_PVP_DM_Peach_Preset_FlySwatter
 	ComparisonValue SECONDARYWEAPONSIDEEFFECT Same
 	ComparisonValue PRIMARYTECHNIQUE Worst
 	ComparisonValue SECONDARYTECHNIQUE Same
+}
+
+InfoCardSlotComparisonList ComparisonList_PVP_DM_Peach_Preset9
+{
+	ComparisonValue HP Same
+	ComparisonValue DASH Same
+	ComparisonValue TEAMJUMP Worst
+	ComparisonValue PRIMARYWEAPON Same
+	ComparisonValue SECONDARYWEAPON Same
+	ComparisonValue PRIMARYWEAPONSIDEEFFECT Better
+	ComparisonValue SECONDARYWEAPONSIDEEFFECT Same
+	ComparisonValue PRIMARYTECHNIQUE Better
+	ComparisonValue SECONDARYTECHNIQUE Worst
 }
 
 InfoCardSlotComparisonList ComparisonList_PVP_DM_RabbidsYoshi_Preset1
@@ -428,4 +493,17 @@ InfoCardSlotComparisonList ComparisonList_PVP_DM_Yoshi_Apocalyptic
 	ComparisonValue SECONDARYWEAPONSIDEEFFECT Same
 	ComparisonValue PRIMARYTECHNIQUE Worst
 	ComparisonValue SECONDARYTECHNIQUE Better
+}
+
+InfoCardSlotComparisonList ComparisonList_PVP_DM_Yoshi_Preset8
+{
+	ComparisonValue HP Same
+	ComparisonValue DASH Same
+	ComparisonValue TEAMJUMP Better
+	ComparisonValue PRIMARYWEAPON Same
+	ComparisonValue SECONDARYWEAPON Same
+	ComparisonValue PRIMARYWEAPONSIDEEFFECT Better
+	ComparisonValue SECONDARYWEAPONSIDEEFFECT Same
+	ComparisonValue PRIMARYTECHNIQUE Worst
+	ComparisonValue SECONDARYTECHNIQUE Same
 }

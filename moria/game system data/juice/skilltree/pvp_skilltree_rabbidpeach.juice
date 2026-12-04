@@ -373,6 +373,13 @@ Skill PVP_DM_SKL_RabbidsPeach_ShieldWeaponDamageReduction < uid=8297F7EA59D4F83E
 				myPrimary_TechniqueDamageReductionWeapon 0.6
 			}
 		}
+		Step Preset4
+		{
+			myBonus
+			{
+				myPrimary_TechniqueDamageReductionWeapon 0.9
+			}
+		}
 	}
 	myDescriptor : Descriptor_SKL_RabbidPeach_ShieldWeaponDamageReduction
 	{

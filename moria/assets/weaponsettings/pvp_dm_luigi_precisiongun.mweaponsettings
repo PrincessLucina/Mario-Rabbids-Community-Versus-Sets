@@ -216,5 +216,33 @@ ListWeaponSettings PVP_DM_Luigi_PrecisionGuns
 		myBulletParameters < uid=8297F7EA59D4D87B0000031E4F47771D > = BulletParameters_Grenade
 		myVersionInfoConditions < uid=8297F7EA59D4D87B0000031FBEF4839C > = VER_Retail
 	}
+	WeaponSettings Luigi_PrecisionGun_Preset8
+	{
+		myGraphObject "moria/graph objects/weapon/wpn_precisiongun_luigi_15.mgraphobject"
+		myEquipmentDescriptor = Descriptor_Luigi_Precision_15
+		myWeaponCategory PrecisionGun
+		myUnlockState Owned
+		myUnlockDescriptor = NULLREFERENCE
+		myPrice
+		{
+			myCurrencyAmount 0
+		}
+		myAttackLevels = AttackLevels_Precisiongun
+		myAttackParameters < uid=D7AA725759D62DFBD82FC043DFB38F07 > : AttackParameters_PrecisionGun
+		{
+			myDamageBase 50
+			myDamageMin -5
+			myDamageMax 5
+			myHitChance 50.0
+			mySuperChance 50.0
+			mySuperDamageMod 0.2
+		}
+		myBonus1 = SideEffect_Honey
+		myBonus2 = NULLREFERENCE
+		myBonus3 = NULLREFERENCE
+		myAdvantage < uid=D7AA725759D62DFB72270290027639C3 > = NULLREFERENCE
+		myBulletParameters < uid=D7AA725759D62DFBFF62608F5997142A > = BulletParameters_PrecisionGun
+		myVersionInfoConditions < uid=D7AA725759D62DFB50B9CB0DC6AA9EDD > = VER_Retail
+	}
 }
 

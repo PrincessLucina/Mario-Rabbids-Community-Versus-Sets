@@ -8,6 +8,9 @@ include "moria/game system data/juice/ui/descriptors/weaponsdescriptors.juice"
 include "moria/game system data/juice/weaponsettings/advantages/advantages.juice"
 include "moria/game system data/juice/ui/descriptors/weaponunlockdescriptors.juice"
 include "moria/game system data/juice/displayingcondition/versioninfo_conditions_list.juice"
+include "moria/game system data/juice/weaponsettings/params/attackparameters_shotgun.juice"
+include "moria/game system data/juice/weaponsettings/params/bulletparameters_shotgun.juice"
+include "moria/game system data/juice/weaponsettings/params/attacklevels_shotgun.juice"
 
 ListWeaponSettings PVP_DM_Yoshi_Powerguns
 {
@@ -122,6 +125,34 @@ ListWeaponSettings PVP_DM_Yoshi_Powerguns
 		myAdvantage < uid=8297F7EA59D64D3B000000604FCE8D8D > = ADV_Sentry_DamageMod
 		myBulletParameters < uid=8297F7EA59D64D3B0000006149640DDD > = BulletParameters_Powergun
 		myVersionInfoConditions < uid=8297F7EA59D64D3B00000062F0568114 > = VER_Retail
+	}
+	WeaponSettings Yoshi_Powergun_Preset5
+	{
+		myGraphObject "moria/graph objects/weapon/wpn_shotgun_rabbidmario_03.mgraphobject"
+		myEquipmentDescriptor = Descriptor_RabbidsMario_Shotgun_4
+		myWeaponCategory Shotgun
+		myUnlockState Owned
+		myUnlockDescriptor = NULLREFERENCE
+		myPrice
+		{
+			myCurrencyAmount 0
+		}
+		myAttackLevels = AttackLevels_Shotgun
+		myAttackParameters < uid=D7AA725759D62DFB68B923C17316996E > : AttackParameters_Shotgun
+		{
+			myDamageBase 50
+			myDamageMin -5
+			myDamageMax 5
+			myHitChance 50.0
+			mySuperChance 50.0
+			mySuperDamageMod 0.2
+		}
+		myBonus1 = SideEffect_Bounce
+		myBonus2 = NULLREFERENCE
+		myBonus3 = NULLREFERENCE
+		myAdvantage < uid=D7AA725759D62DFB991571CF9A91A709 > = NULLREFERENCE
+		myBulletParameters < uid=D7AA725759D62DFB6C8A6AEABAAC151E > = BulletParameters_ShotgunCone
+		myVersionInfoConditions < uid=D7AA725759D62DFBB30D87A77FDA9EE9 > = VER_Retail
 	}
 }
 

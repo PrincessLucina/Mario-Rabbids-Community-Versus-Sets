@@ -50,6 +50,20 @@ PresetDescriptor Descriptor_PVP_DM_Mario_Sticky
 	myInfoCardSlotComparison = ComparisonList_PVP_DM_Mario_Sticky
 }
 
+PresetDescriptor Descriptor_PVP_DM_Mario_8
+{
+	myName "contextComment = \"Descriptor_PVP_DM_Mario_8_Name\", description = \"Descriptor_PVP_DM_Mario_8_Name\", enabled = true, guid = #D7AA725759E8BCDD0000000001000008, lineVersion = 0, maxLength = 47, text = \"Descriptor_PVP_DM_Mario_8_Name\""
+	myInfoCardLayout = Infocard_Layout_Preset
+	myInfoCardSlotComparison = ComparisonList_PVP_DM_Mario_8
+}
+
+PresetDescriptor Descriptor_PVP_DM_Mario_9
+{
+	myName "contextComment = \"Descriptor_PVP_DM_Mario_9_Name\", description = \"Descriptor_PVP_DM_Mario_9_Name\", enabled = true, guid = #D7AA725759E8BCDD0000000001000009, lineVersion = 0, maxLength = 47, text = \"Descriptor_PVP_DM_Mario_9_Name\""
+	myInfoCardLayout = Infocard_Layout_Preset
+	myInfoCardSlotComparison = ComparisonList_PVP_DM_Mario_9
+}
+
 PresetDescriptor Descriptor_PVP_DM_RabbidsLuigi_Preset1
 {
 	myName "contextComment = \"Descriptor_PVP_DM_RabbidsLuigi_Preset1_Name\", description = \"Descriptor_PVP_DM_RabbidsLuigi_Preset1_Name\", enabled = true, guid = #D6AA725759E8BCEA000000349BBC5B46, lineVersion = 0, maxLength = 47, text = \"Descriptor_PVP_DM_RabbidsLuigi_Preset1_Name\""
@@ -218,6 +232,13 @@ PresetDescriptor Descriptor_PVP_DM_Luigi_Preset_TechDemo
 	myInfoCardSlotComparison = ComparisonList_PVP_DM_Luigi_Preset_TechDemo
 }
 
+PresetDescriptor Descriptor_PVP_DM_Luigi_Preset8
+{
+	myName "contextComment = \"Descriptor_PVP_DM_Luigi_Preset8_Name\", description = \"Descriptor_PVP_DM_Luigi_Preset8_Name\", enabled = true, guid = #D7AA725759E8BCDD0000000004000008, lineVersion = 0, maxLength = 47, text = \"Descriptor_PVP_DM_Luigi_Preset8_Name\""
+	myInfoCardLayout = Infocard_Layout_Preset
+	myInfoCardSlotComparison = ComparisonList_PVP_DM_Luigi_Preset8
+}
+
 PresetDescriptor Descriptor_PVP_DM_RabbidsMario_Preset1
 {
 	myName "contextComment = \"Descriptor_PVP_DM_RabbidsMario_Preset1_Name\", description = \"Descriptor_PVP_DM_RabbidsMario_Preset1_Name\", enabled = true, guid = #D6AA725759E8BD080000003EC372F0DE, lineVersion = 0, maxLength = 47, text = \"Descriptor_PVP_DM_RabbidsMario_Preset1_Name\""
@@ -258,6 +279,13 @@ PresetDescriptor Descriptor_PVP_DM_RabbidsMario_Preset6
 	myName "contextComment = \"Descriptor_PVP_DM_RabbidsMario_Preset6_Name\", description = \"Descriptor_PVP_DM_RabbidsMario_Preset6_Name\", enabled = true, guid = #D7AA725759E8BCDD0000000005000006, lineVersion = 0, maxLength = 47, text = \"Descriptor_PVP_DM_RabbidsMario_Preset6_Name\""
 	myInfoCardLayout = Infocard_Layout_Preset
 	myInfoCardSlotComparison = ComparisonList_PVP_DM_RabbidsMario_Preset3
+}
+
+PresetDescriptor Descriptor_PVP_DM_RabbidsMario_Preset7
+{
+	myName "contextComment = \"Descriptor_PVP_DM_RabbidsMario_Preset7_Name\", description = \"Descriptor_PVP_DM_RabbidsMario_Preset7_Name\", enabled = true, guid = #D7AA725759E8BCDD0000000005000007, lineVersion = 0, maxLength = 47, text = \"Descriptor_PVP_DM_RabbidsMario_Preset7_Name\""
+	myInfoCardLayout = Infocard_Layout_Preset
+	myInfoCardSlotComparison = ComparisonList_PVP_DM_RabbidsMario_Preset7
 }
 
 PresetDescriptor Descriptor_PVP_DM_Peach_Preset1
@@ -314,6 +342,13 @@ PresetDescriptor Descriptor_PVP_DM_Peach_Preset_FlySwatter
 	myName "contextComment = \"Descriptor_PVP_DM_Peach_Preset_FlySwatter\", description = \"Descriptor_PVP_DM_Peach_Preset_FlySwatter\", enabled = true, guid = #D7AA725759E8BCDD0000000006000008, lineVersion = 0, maxLength = 47, text = \"Descriptor_PVP_DM_Peach_Preset_FlySwatter\""
 	myInfoCardLayout = Infocard_Layout_Preset
 	myInfoCardSlotComparison = ComparisonList_PVP_DM_Peach_Preset_FlySwatter
+}
+
+PresetDescriptor Descriptor_PVP_DM_Peach_Preset9
+{
+	myName "contextComment = \"Descriptor_PVP_DM_Peach_Preset9_Name\", description = \"Descriptor_PVP_DM_Peach_Preset9_Name\", enabled = true, guid = #D7AA725759E8BCDD0000000006000009, lineVersion = 0, maxLength = 47, text = \"Descriptor_PVP_DM_Peach_Preset9_Name\""
+	myInfoCardLayout = Infocard_Layout_Preset
+	myInfoCardSlotComparison = ComparisonList_PVP_DM_Peach_Preset9
 }
 
 PresetDescriptor Descriptor_PVP_DM_RabbidsYoshi_Preset1
@@ -426,4 +461,11 @@ PresetDescriptor Descriptor_PVP_DM_Yoshi_Preset_Apocalyptic
 	myName "contextComment = \"Descriptor_PVP_DM_Yoshi_Preset_Apocalyptic\", description = \"Descriptor_PVP_DM_Yoshi_Preset_Apocalyptic\", enabled = true, guid = #D7AA725759E8BCDD0000000008000007, lineVersion = 0, maxLength = 47, text = \"Descriptor_PVP_DM_Yoshi_Preset_Apocalyptic\""
 	myInfoCardLayout = Infocard_Layout_Preset
 	myInfoCardSlotComparison = ComparisonList_PVP_DM_Yoshi_Apocalyptic
+}
+
+PresetDescriptor Descriptor_PVP_DM_Yoshi_Preset8
+{
+	myName "contextComment = \"Descriptor_PVP_DM_Yoshi_Preset8_Name\", description = \"Descriptor_PVP_DM_Yoshi_Preset8_Name\", enabled = true, guid = #D7AA725759E8BCDD0000000008000008, lineVersion = 0, maxLength = 47, text = \"Descriptor_PVP_DM_Yoshi_Preset8_Name\""
+	myInfoCardLayout = Infocard_Layout_Preset
+	myInfoCardSlotComparison = ComparisonList_PVP_DM_Yoshi_Preset8
 }

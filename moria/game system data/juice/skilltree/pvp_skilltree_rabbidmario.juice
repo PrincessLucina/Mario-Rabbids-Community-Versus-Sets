@@ -408,6 +408,14 @@ Skill PVP_DM_SKL_RabbidsMario_ShieldWeaponDamageReduction < uid=8297F7EA59D4B2B3
 				myPrimary_TechniqueDamageReductionWeapon 0.4
 			}
 		}
+		Step Preset4
+		{
+			myBonus
+			{
+				myPrimary_TechniqueDamageReductionWeapon 0.8
+			}
+		}
+
 	}
 	myDescriptor : Descriptor_SKL_RabbidMario_ShieldWeaponDamageReduction
 	{
@@ -472,6 +480,13 @@ Skill PVP_DM_SKL_RabbidsMario_ShieldCooldown < uid=8297F7EA59D4B2B3000001FFC3929
 			myBonus
 			{
 				myPrimary_TechniqueCooldown 1
+			}
+		}
+		Step Preset4
+		{
+			myBonus
+			{
+				myPrimary_TechniqueCooldown 3
 			}
 		}
 	}

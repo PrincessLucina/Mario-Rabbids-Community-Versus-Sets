@@ -562,17 +562,96 @@ FighterPreset PVP_DM_Mario_Sticky < uid=D7AA725759D62DFA0000000001000007 >
 	}
 }
 
-FighterPreset PVP_DM_Mario_Preset8 < uid=D7AA725759D62DFA0000000001000008 >
+FighterPreset PVP_DM_Mario_8 < uid=D7AA725759D62DFA0000000001000008 >
 {
-    myDescriptor = Descriptor_PVP_DM_Mario_Preset8
-    myFighterSetup < uid=D6AA725759D62DFA0000004F8A31C2B7 >
+	myDescriptor = Descriptor_PVP_DM_Mario_8
+	myFighterSetup < uid=D7AA725759E8BCDD0000000001000008 >
 	{
 		myRank Rank0
 		myMoveAbility Core1
 		myPrimaryWeaponAvailable TRUE
-		myPrimaryWeaponId Weapon1
+		myPrimaryWeaponId Weapon5
 		mySecondaryWeaponAvailable TRUE
-		mySecondaryWeaponId Weapon1
+		mySecondaryWeaponId Weapon5
+		myPrimaryTechniqueAvailable TRUE
+		mySecondaryTechniqueAvailable TRUE
+	}
+	mySkillTreeSetup
+	{
+		SkillState PVP_DM_SKL_Mario_DashDamage
+		{
+			mySkillBonusID < uid=D6AA725759D4B19300000010DA0BF3F0 > = PVP_DM_SKL_Mario_DashDamage
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Mario_TeamJumpCleanse
+		{
+			mySkillBonusID < uid=D6AA725759D4B23C00000011DFAED516 > = PVP_DM_SKL_Mario_TeamJumpCleanse
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Mario_StompRadius
+		{
+			mySkillBonusID < uid=D6AA725759D4B23C00000012654C6D87 > = PVP_DM_SKL_Mario_StompRadius
+			mySkillLevel 2
+		}
+		SkillState PVP_DM_SKL_Mario_StompDamage
+		{
+			mySkillBonusID < uid=D6AA725759D4B23C0000001355EFEF29 > = PVP_DM_SKL_Mario_StompDamage
+			mySkillLevel 2
+		}
+		SkillState PVP_DM_SKL_Mario_ReactNumber
+		{
+			mySkillBonusID < uid=D6AA725759D4B3DB00000014D0FE0217 > = PVP_DM_SKL_Mario_ReactNumber
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Mario_ReactDamage
+		{
+			mySkillBonusID < uid=D6AA725759D4B3DB0000001579517B7B > = PVP_DM_SKL_Mario_ReactDamage
+			mySkillLevel 3
+		}
+		SkillState PVP_DM_SKL_Mario_ReactCooldown
+		{
+			mySkillBonusID < uid=D6AA725759D4B3DB000000167F770183 > = PVP_DM_SKL_Mario_ReactCooldown
+			mySkillLevel 2
+		}
+		SkillState PVP_DM_SKL_Mario_EmpowerCooldown
+		{
+			mySkillBonusID < uid=D6AA725759D4B3DB0000001755CB3FE3 > = PVP_DM_SKL_Mario_EmpowerCooldown
+			mySkillLevel 3
+		}
+		SkillState PVP_DM_SKL_Mario_EmpowerRadius
+		{
+			mySkillBonusID < uid=D6AA725759D4B3DB00000018750561F7 > = PVP_DM_SKL_Mario_EmpowerRadius
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Mario_EmpowerIncrement
+		{
+			mySkillBonusID < uid=D6AA725759D4B3DB00000019877D468F > = PVP_DM_SKL_Mario_EmpowerIncrement
+			mySkillLevel 1
+		}
+		SkillState SecondaryWeaponUnlock
+		{
+			mySkillBonusID < uid=D6AA725759D74CEE00000014421668AC > = PVP_DM_SKL_Mario_Melee
+			mySkillLevel 0
+		}
+		SkillState SecondaryTechniqueUnlock
+		{
+			mySkillBonusID < uid=D6AA725759D74CEE0000001596162BC1 > = PVP_DM_SKL_Mario_Empower
+			mySkillLevel 0
+		}
+	}
+}
+
+FighterPreset PVP_DM_Mario_9 < uid=D7AA725759D62DFA0000000001000009 >
+{
+	myDescriptor = Descriptor_PVP_DM_Mario_9
+	myFighterSetup < uid=D7AA725759E8BCDD0000000001000009 >
+	{
+		myRank Rank0
+		myMoveAbility Core1
+		myPrimaryWeaponAvailable TRUE
+		myPrimaryWeaponId Weapon6
+		mySecondaryWeaponAvailable TRUE
+		mySecondaryWeaponId Weapon6
 		myPrimaryTechniqueAvailable TRUE
 		mySecondaryTechniqueAvailable TRUE
 	}
@@ -606,36 +685,36 @@ FighterPreset PVP_DM_Mario_Preset8 < uid=D7AA725759D62DFA0000000001000008 >
 		SkillState PVP_DM_SKL_Mario_ReactDamage
 		{
 			mySkillBonusID < uid=D6AA725759D4B3DB0000001579517B7B > = PVP_DM_SKL_Mario_ReactDamage
-			mySkillLevel 0
+			mySkillLevel 2
 		}
 		SkillState PVP_DM_SKL_Mario_ReactCooldown
 		{
 			mySkillBonusID < uid=D6AA725759D4B3DB000000167F770183 > = PVP_DM_SKL_Mario_ReactCooldown
-			mySkillLevel 0
+			mySkillLevel 2
 		}
 		SkillState PVP_DM_SKL_Mario_EmpowerCooldown
 		{
 			mySkillBonusID < uid=D6AA725759D4B3DB0000001755CB3FE3 > = PVP_DM_SKL_Mario_EmpowerCooldown
-			mySkillLevel 0
+			mySkillLevel 3
 		}
 		SkillState PVP_DM_SKL_Mario_EmpowerRadius
 		{
 			mySkillBonusID < uid=D6AA725759D4B3DB00000018750561F7 > = PVP_DM_SKL_Mario_EmpowerRadius
-			mySkillLevel 0
+			mySkillLevel 3
 		}
 		SkillState PVP_DM_SKL_Mario_EmpowerIncrement
 		{
 			mySkillBonusID < uid=D6AA725759D4B3DB00000019877D468F > = PVP_DM_SKL_Mario_EmpowerIncrement
-			mySkillLevel 0
+			mySkillLevel 3
 		}
 		SkillState SecondaryWeaponUnlock
 		{
-			mySkillBonusID < uid=D6AA725759D74CD500000010B73069A3 > = PVP_DM_SKL_Mario_Melee
+			mySkillBonusID < uid=D6AA725759D74CEE00000014421668AC > = PVP_DM_SKL_Mario_Melee
 			mySkillLevel 0
 		}
 		SkillState SecondaryTechniqueUnlock
 		{
-			mySkillBonusID < uid=D6AA725759D74CD5000000119C291FB0 > = PVP_DM_SKL_Mario_Empower
+			mySkillBonusID < uid=D6AA725759D74CEE0000001596162BC1 > = PVP_DM_SKL_Mario_Empower
 			mySkillLevel 0
 		}
 	}
@@ -2432,6 +2511,75 @@ FighterPreset PVP_DM_Luigi_Preset_TechDemo < uid=D7AA725759D62DFA000000000400000
 	}
 }
 
+FighterPreset PVP_DM_Luigi_Preset8 < uid=D7AA725759D62DFA0000000004000008 >
+{
+	myDescriptor = Descriptor_PVP_DM_Luigi_Preset8
+	myFighterSetup < uid=D7AA725759E8BCDD0000000004000008 >
+	{
+		myRank Rank0
+		myMoveAbility Core1
+		myPrimaryWeaponAvailable TRUE
+		myPrimaryWeaponId Weapon8
+		mySecondaryWeaponAvailable TRUE
+		mySecondaryWeaponId Weapon1
+		myPrimaryTechniqueAvailable TRUE
+		mySecondaryTechniqueAvailable TRUE
+	}
+	mySkillTreeSetup
+	{
+		SkillState PVP_DM_SKL_Luigi_DashDamage
+		{
+			mySkillBonusID < uid=8297F7EA59D6599100000042863D0DAD > = PVP_DM_SKL_Luigi_DashDamage
+			mySkillLevel 2
+		}
+		SkillState PVP_DM_SKL_Luigi_TeamJumpCleanse
+		{
+			mySkillBonusID < uid=8297F7EA59D6599100000043B7E3F35E > = PVP_DM_SKL_Luigi_TeamJumpCleanse
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Luigi_ReactNumber
+		{
+			mySkillBonusID < uid=8297F7EA59D6599100000044CE5D438E > = PVP_DM_SKL_Luigi_ReactNumber
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Luigi_ReactDamage
+		{
+			mySkillBonusID < uid=8297F7EA59D6599100000045D9830F0D > = PVP_DM_SKL_Luigi_ReactDamage
+			mySkillLevel 1
+		}
+		SkillState PVP_DM_SKL_Luigi_ReactCooldown
+		{
+			mySkillBonusID < uid=8297F7EA59D6599100000046B7BD21F5 > = PVP_DM_SKL_Luigi_ReactCooldown
+			mySkillLevel 2
+		}
+		SkillState PVP_DM_SKL_Luigi_MarathonerCooldown
+		{
+			mySkillBonusID < uid=8297F7EA59D65991000000471F6C4D5F > = PVP_DM_SKL_Luigi_MarathonerCooldown
+			mySkillLevel 2
+		}
+		SkillState PVP_DM_SKL_Luigi_MarathonerRadius
+		{
+			mySkillBonusID < uid=8297F7EA59D65991000000483B093C0F > = PVP_DM_SKL_Luigi_MarathonerRadius
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Luigi_MarathonerIncrement
+		{
+			mySkillBonusID < uid=8297F7EA59D6599100000049FA33A704 > = PVP_DM_SKL_Luigi_MarathonerIncrement
+			mySkillLevel 2
+		}
+		SkillState SecondaryWeaponUnlock
+		{
+			mySkillBonusID < uid=D6AA725759D74E3F00000022389C9D4F > = PVP_DM_SKL_Luigi_Deployable
+			mySkillLevel 0
+		}
+		SkillState SecondaryTechniqueUnlock
+		{
+			mySkillBonusID < uid=D6AA725759D74E3F00000023F4668238 > = PVP_DM_SKL_Luigi_Marathoner
+			mySkillLevel 0
+		}
+	}
+}
+
 FighterPreset PVP_DM_RabbidsMario_Preset1 < uid=D6AA725759D62DFA000000227E191508 >
 {
 	myDescriptor = Descriptor_PVP_DM_RabbidsMario_Preset1
@@ -2852,6 +3000,80 @@ FighterPreset PVP_DM_RabbidsMario_Preset6 < uid=D7AA725759D62DFA0000000005000006
 		{
 			mySkillBonusID < uid=8297F7EA59D65A7200000072C3A52E1B > = PVP_DM_SKL_RabbidsMario_ShieldCooldown
 			mySkillLevel 2
+		}
+		SkillState PVP_DM_SKL_RabbidsMario_MagnetDanceCooldown
+		{
+			mySkillBonusID < uid=8297F7EA59D65A7200000073B5E0CD8B > = PVP_DM_SKL_RabbidsMario_MagnetDanceCooldown
+			mySkillLevel 2
+		}
+		SkillState PVP_DM_SKL_RabbidsMario_MagnetDanceRadius
+		{
+			mySkillBonusID < uid=8297F7EA59D65A72000000743AA3D1AA > = PVP_DM_SKL_RabbidsMario_MagnetDanceRadius
+			mySkillLevel 2
+		}
+		SkillState SecondaryWeaponUnlock
+		{
+			mySkillBonusID < uid=D6AA725759D74E3F0000002C24F2127B > = PVP_DM_SKL_RabbidsMario_Melee
+			mySkillLevel 0
+		}
+		SkillState SecondaryTechniqueUnlock
+		{
+			mySkillBonusID < uid=D6AA725759D74E3F0000002DB63153CC > = PVP_DM_SKL_RabbidsMario_MagnetDance
+			mySkillLevel 0
+		}
+	}
+}
+
+FighterPreset PVP_DM_RabbidsMario_Preset7 < uid=D7AA725759D62DFA0000000005000007 >
+{
+	myDescriptor = Descriptor_PVP_DM_RabbidsMario_Preset7
+	myFighterSetup < uid=D7AA725759E8BCDD0000000005000007 >
+	{
+		myRank Rank2
+		myMoveAbility Core3
+		myPrimaryWeaponAvailable TRUE
+		myPrimaryWeaponId Weapon1
+		mySecondaryWeaponAvailable TRUE
+		mySecondaryWeaponId Weapon2
+		myPrimaryTechniqueAvailable TRUE
+		mySecondaryTechniqueAvailable TRUE
+	}
+	mySkillTreeSetup
+	{
+		SkillState PVP_DM_SKL_RabbidsMario_DashDamage
+		{
+			mySkillBonusID < uid=8297F7EA59D65A720000006C87C36263 > = PVP_DM_SKL_RabbidsMario_DashDamage
+			mySkillLevel 2
+		}
+		SkillState PVP_DM_SKL_RabbidsMario_DashNumber
+		{
+			mySkillBonusID < uid=8297F7EA59D65A720000006D227D5317 > = PVP_DM_SKL_RabbidsMario_DashNumber
+			mySkillLevel 2
+		}
+		SkillState PVP_DM_SKL_RabbidsMario_ExplosiveDashRadius
+		{
+			mySkillBonusID < uid=8297F7EA59D65A720000006E34E8055C > = PVP_DM_SKL_RabbidsMario_ExplosiveDashRadius
+			mySkillLevel 1
+		}
+		SkillState PVP_DM_SKL_RabbidsMario_TeamJumpCleanse
+		{
+			mySkillBonusID < uid=8297F7EA59D65A720000006FE372A82C > = PVP_DM_SKL_RabbidsMario_TeamJumpCleanse
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_RabbidsMario_ShieldWeaponDamageReduction
+		{
+			mySkillBonusID < uid=8297F7EA59D65A72000000707F3E1E5B > = PVP_DM_SKL_RabbidsMario_ShieldWeaponDamageReduction
+			mySkillLevel 3
+		}
+		SkillState PVP_DM_SKL_RabbidsMario_ShieldMoveDamageReduction
+		{
+			mySkillBonusID < uid=8297F7EA59D65A7200000071B7131F40 > = PVP_DM_SKL_RabbidsMario_ShieldMoveDamageReduction
+			mySkillLevel 2
+		}
+		SkillState PVP_DM_SKL_RabbidsMario_ShieldCooldown
+		{
+			mySkillBonusID < uid=8297F7EA59D65A7200000072C3A52E1B > = PVP_DM_SKL_RabbidsMario_ShieldCooldown
+			mySkillLevel 3
 		}
 		SkillState PVP_DM_SKL_RabbidsMario_MagnetDanceCooldown
 		{
@@ -3463,6 +3685,80 @@ FighterPreset PVP_DM_Peach_Preset_FlySwatter < uid=D7AA725759D62DFA0000000006000
 		SkillState SecondaryTechniqueUnlock
 		{
 			mySkillBonusID < uid=D6AA725759D74E3F0000003126FF6C11 > = PVP_DM_SKL_Peach_Protect
+			mySkillLevel 0
+		}
+	}
+}
+
+FighterPreset PVP_DM_Peach_Preset9 < uid=D7AA725759D62DFA0000000006000009 >
+{
+	myDescriptor = Descriptor_PVP_DM_Peach_Preset9
+	myFighterSetup < uid=D7AA725759E8BCDD0000000006000009 >
+	{
+		myRank Rank2
+		myMoveAbility Core1
+		myPrimaryWeaponAvailable TRUE
+		myPrimaryWeaponId Weapon9
+		mySecondaryWeaponAvailable TRUE
+		mySecondaryWeaponId Weapon1
+		myPrimaryTechniqueAvailable TRUE
+		mySecondaryTechniqueAvailable TRUE
+	}
+	mySkillTreeSetup
+	{
+		SkillState PVP_DM_SKL_Peach_DashDamage
+		{
+			mySkillBonusID < uid=8297F7EA59D65B0E00000075156520A1 > = PVP_DM_SKL_Peach_DashDamage
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Peach_TeamJumpCleanse
+		{
+			mySkillBonusID < uid=8297F7EA59D65B0E00000076FF5A01E0 > = PVP_DM_SKL_Peach_TeamJumpCleanse
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Peach_TeamJumpLoveRadius
+		{
+			mySkillBonusID < uid=8297F7EA59D65B0E000000774C650715 > = PVP_DM_SKL_Peach_TeamJumpLoveRadius
+			mySkillLevel 1
+		}
+		SkillState PVP_DM_SKL_Peach_TeamJumpLoveHeal
+		{
+			mySkillBonusID < uid=8297F7EA59D65B0E00000078686FA1B2 > = PVP_DM_SKL_Peach_TeamJumpLoveHeal
+			mySkillLevel 2
+		}
+		SkillState PVP_DM_SKL_Peach_ReactDamage
+		{
+			mySkillBonusID < uid=8297F7EA59D65B0E000000795433E436 > = PVP_DM_SKL_Peach_ReactDamage
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Peach_ReactCooldown
+		{
+			mySkillBonusID < uid=8297F7EA59D65B0E0000007A7B49BA51 > = PVP_DM_SKL_Peach_ReactCooldown
+			mySkillLevel 7
+		}
+		SkillState PVP_DM_SKL_Peach_ProtectCooldown
+		{
+			mySkillBonusID < uid=8297F7EA59D65B0E0000007B1F704782 > = PVP_DM_SKL_Peach_ProtectCooldown
+			mySkillLevel 2
+		}
+		SkillState PVP_DM_SKL_Peach_ProtectRadius
+		{
+			mySkillBonusID < uid=8297F7EA59D65B0E0000007C0A0717EF > = PVP_DM_SKL_Peach_ProtectRadius
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Peach_ProtectIncrement
+		{
+			mySkillBonusID < uid=8297F7EA59D65B0E0000007DC1DE50CD > = PVP_DM_SKL_Peach_ProtectIncrement
+			mySkillLevel 0
+		}
+		SkillState SecondaryWeaponUnlock
+		{
+			mySkillBonusID < uid=D6AA725759D74E3F0000002ED9BF2DB7 > = PVP_DM_SKL_Peach_Grenade
+			mySkillLevel 0
+		}
+		SkillState SecondaryTechniqueUnlock
+		{
+			mySkillBonusID < uid=D6AA725759D74E3F0000002FAEB94DC5 > = PVP_DM_SKL_Peach_Protect
 			mySkillLevel 0
 		}
 	}
@@ -4617,6 +4913,75 @@ FighterPreset PVP_DM_Yoshi_Preset_Apocalyptic < uid=D7AA725759D62DFA000000000800
 	}
 }
 
+FighterPreset PVP_DM_Yoshi_Preset8 < uid=D7AA725759D62DFA0000000008000008 >
+{
+	myDescriptor = Descriptor_PVP_DM_Yoshi_Preset8
+	myFighterSetup < uid=D7AA725759E8BCDD0000000008000008 >
+	{
+		myRank Rank2
+		myMoveAbility Core3
+		myPrimaryWeaponAvailable TRUE
+		myPrimaryWeaponId Weapon5
+		mySecondaryWeaponAvailable TRUE
+		mySecondaryWeaponId Weapon1
+		myPrimaryTechniqueAvailable TRUE
+		mySecondaryTechniqueAvailable TRUE
+	}
+	mySkillTreeSetup
+	{
+		SkillState PVP_DM_SKL_Yoshi_DashDamage
+		{
+			mySkillBonusID < uid=8297F7EA59D65C3A000000BBC4F462D4 > = PVP_DM_SKL_Yoshi_DashDamage
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Yoshi_TeamJumpCleanse
+		{
+			mySkillBonusID < uid=8297F7EA59D65C3A000000BCB66031A2 > = PVP_DM_SKL_Yoshi_TeamJumpCleanse
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Yoshi_EarthquakeJumpRadius
+		{
+			mySkillBonusID < uid=8297F7EA59D65C3A000000BD1173333E > = PVP_DM_SKL_Yoshi_EarthquakeJumpRadius
+			mySkillLevel 3
+		}
+		SkillState PVP_DM_SKL_Yoshi_EarthquakeJumpDamage
+		{
+			mySkillBonusID < uid=8297F7EA59D65C3A000000BEF539A0B5 > = PVP_DM_SKL_Yoshi_EarthquakeJumpDamage
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Yoshi_ReactDamage
+		{
+			mySkillBonusID < uid=8297F7EA59D65C3A000000BF92BC9E04 > = PVP_DM_SKL_Yoshi_ReactDamage
+			mySkillLevel 1
+		}
+		SkillState PVP_DM_SKL_Yoshi_ReactCooldown
+		{
+			mySkillBonusID < uid=8297F7EA59D65C3A000000C025E640D0 > = PVP_DM_SKL_Yoshi_ReactCooldown
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Yoshi_LuckyShotCooldown
+		{
+			mySkillBonusID < uid=8297F7EA59D65C3A000000C1AD846D91 > = PVP_DM_SKL_Yoshi_LuckyShotCooldown
+			mySkillLevel 0
+		}
+		SkillState PVP_DM_SKL_Yoshi_LuckyShotRadius
+		{
+			mySkillBonusID < uid=8297F7EA59D65C3A000000C295804C9C > = PVP_DM_SKL_Yoshi_LuckyShotRadius
+			mySkillLevel 2
+		}
+		SkillState SecondaryWeaponUnlock
+		{
+			mySkillBonusID < uid=D6AA725759D74EC40000003EBEAC7CB1 > = PVP_DM_SKL_Yoshi_Rocket
+			mySkillLevel 0
+		}
+		SkillState SecondaryTechniqueUnlock
+		{
+			mySkillBonusID < uid=D6AA725759D74EC40000003FDAF0C469 > = PVP_DM_SKL_Yoshi_LuckyShot
+			mySkillLevel 0
+		}
+	}
+}
+
 GameModeFighterPresets GameMode_Deathmatch
 {
 	myGameMode PVP_DeathMatch
@@ -4631,7 +4996,9 @@ GameModeFighterPresets GameMode_Deathmatch
 			FighterPreset Preset5 < uid=D6AA725759D355D20000053129BDE038 > = PVP_DM_Mario_Preset5
 			FighterPreset Preset6 < uid=D6AA725759D355D200000532075BDE7C > = PVP_DM_Mario_Preset6
 			FighterPreset Preset7 < uid=D7AA725759D62DFA0000000001000007 > = PVP_DM_Mario_Sticky
-			FighterPreset Preset8 < uid=D6AA725759D355D200000530E5C2DC6D > = PVP_DM_Mario_Preset8
+			FighterPreset Preset8 < uid=D7AA725759D62DFA0000000001000008 > = PVP_DM_Mario_8
+			FighterPreset Preset9 < uid=D7AA725759D62DFA0000000001000009 > = PVP_DM_Mario_9
+
 		}
 		FighterPresetsList PVP_DM_RabbidsPeach
 		{
@@ -4665,6 +5032,7 @@ GameModeFighterPresets GameMode_Deathmatch
 			FighterPreset Preset5 < uid=D6AA725759D62DFA00000041D19B33FD > = PVP_DM_Luigi_Preset5
 			FighterPreset Preset6 < uid=D6AA725759D62DFA00000042C9421585 > = PVP_DM_Luigi_Preset6
 			FighterPreset Preset7 < uid=D6AA725759D62DFA00000042C9421585 > = PVP_DM_Luigi_Preset_TechDemo
+			FighterPreset Preset8 < uid=D7AA725759D62DFA0000000004000008 > = PVP_DM_Luigi_Preset8
 		}
 		FighterPresetsList PVP_DM_RabbidsMario
 		{
@@ -4674,6 +5042,7 @@ GameModeFighterPresets GameMode_Deathmatch
 			FighterPreset Preset4 < uid=D6AA725759D62DFA000000438FB70D15 > = PVP_DM_RabbidsMario_Preset4
 			FighterPreset Preset5 < uid=D6AA725759D62DFA00000044A9CDD482 > = PVP_DM_RabbidsMario_Preset5
 			FighterPreset Preset6 < uid=D6AA725759D62DFA00000045A1C11E9D > = PVP_DM_RabbidsMario_Preset6
+			FighterPreset Preset7 < uid=D7AA725759D62DFA0000000005000007 > = PVP_DM_RabbidsMario_Preset7
 		}
 		FighterPresetsList PVP_DM_Peach
 		{
@@ -4685,6 +5054,7 @@ GameModeFighterPresets GameMode_Deathmatch
 			FighterPreset Preset6 < uid=D6AA725759D62DFA0000004888B00816 > = PVP_DM_Peach_Preset6
 			FighterPreset Preset7 < uid=D6AA725759D62DFA0000004888B00816 > = PVP_DM_Peach_Preset7
 			FighterPreset Preset8 < uid=D6AA725759D62DFA0000004888B00816 > = PVP_DM_Peach_Preset_FlySwatter
+			FighterPreset Preset9 < uid=D7AA725759D62DFA0000000006000009 > = PVP_DM_Peach_Preset9
 		}
 		FighterPresetsList PVP_DM_RabbidsYoshi
 		{
@@ -4706,7 +5076,8 @@ GameModeFighterPresets GameMode_Deathmatch
 			FighterPreset Preset4 < uid=D6AA725759D62DFA0000004C5DE5C113 > = PVP_DM_Yoshi_Preset4
 			FighterPreset Preset5 < uid=D6AA725759D62DFA0000004D1A5DB746 > = PVP_DM_Yoshi_Preset5
 			FighterPreset Preset6 < uid=D6AA725759D62DFA0000004E130322AE > = PVP_DM_Yoshi_Preset6
-            FighterPreset Preset7 < uid=D6AA725759D62DFA0000004E130322AE > = PVP_DM_Yoshi_Preset_Apocalyptic
+            		FighterPreset Preset7 < uid=D6AA725759D62DFA0000004E130322AE > = PVP_DM_Yoshi_Preset_Apocalyptic
+			FighterPreset Preset8 < uid=D7AA725759D62DFA0000000008000008 > = PVP_DM_Yoshi_Preset8
 		}
 	}
 }

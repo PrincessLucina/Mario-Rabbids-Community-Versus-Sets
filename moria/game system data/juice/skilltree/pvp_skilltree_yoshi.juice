@@ -283,6 +283,13 @@ Skill PVP_DM_SKL_Yoshi_EarthquakeJumpRadius < uid=8297F7EA59D4E5BD00000486AC05AB
 				myQuakeRadius 7
 			}
 		}
+		Step Preset4
+		{
+			myBonus
+			{
+				myQuakeRadius 13
+			}
+		}
 	}
 	myDescriptor : Descriptor_SKL_EarthquakeJumpRadius
 	{

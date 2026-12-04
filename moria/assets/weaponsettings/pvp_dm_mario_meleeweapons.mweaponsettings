@@ -127,5 +127,63 @@ ListWeaponSettings PVP_DM_Mario_MeleeWeapons
 		myBulletParameters < uid=8297F7EA59D62C99000000E6F67014F8 > = BulletParameters_MeleeWeapon
 		myVersionInfoConditions < uid=8297F7EA59D62C99000000E7EBA78C17 > = VER_Retail
 	}
+	WeaponSettings Mario_MeleeWeapon_8
+	{
+		myGraphObject "moria/graph objects/weapon/wpn_melee_mario_03.mgraphobject"
+		myEquipmentDescriptor = Descriptor_Mario_Melee_5
+		myWeaponCategory MeleeWeapon
+		myUnlockState Owned
+		myUnlockDescriptor = NULLREFERENCE
+		myPrice
+		{
+			myCurrencyAmount 0
+		}
+		myAttackLevels = AttackLevels_MeleeWeapon
+		myAttackParameters < uid=D6AA725759CD2AE5000000CBEB586277 > : AttackParameters_MeleeWeapon
+		{
+			myDamageBase 30
+			myDamageMin -5
+			myDamageMax 5
+			myCoverDamage 0.0
+			myHitChance 50.0
+			mySuperChance 80.0
+			mySuperDamageMod 0.2
+		}
+		myBonus1 = SideEffect_Push
+		myBonus2 = NULLREFERENCE
+		myBonus3 = NULLREFERENCE
+		myAdvantage < uid=D6AA725759CD2AE5000000CC80CD50D1 > = NULLREFERENCE
+		myBulletParameters < uid=D6AA725759CD2AE5000000CD52889CC3 > = BulletParameters_MeleeWeapon
+		myVersionInfoConditions < uid=D6AA725759CD2AE5000000CE9C30AC90 > = VER_Retail
+	}
+	WeaponSettings Mario_MeleeWeapon_9
+	{
+		myGraphObject "moria/graph objects/weapon/wpn_melee_mario_03.mgraphobject"
+		myEquipmentDescriptor = Descriptor_Mario_Melee_5
+		myWeaponCategory MeleeWeapon
+		myUnlockState Owned
+		myUnlockDescriptor = NULLREFERENCE
+		myPrice
+		{
+			myCurrencyAmount 0
+		}
+		myAttackLevels = AttackLevels_MeleeWeapon
+		myAttackParameters < uid=D6AA725759CD2AE5000000CBEB586277 > : AttackParameters_MeleeWeapon
+		{
+			myDamageBase 70
+			myDamageMin -5
+			myDamageMax 5
+			myCoverDamage 0.0
+			myHitChance 50.0
+			mySuperChance 50.0
+			mySuperDamageMod 0.2
+		}
+		myBonus1 = SideEffect_Bounce
+		myBonus2 = NULLREFERENCE
+		myBonus3 = NULLREFERENCE
+		myAdvantage < uid=D6AA725759CD2AE5000000CC80CD50D1 > = NULLREFERENCE
+		myBulletParameters < uid=D6AA725759CD2AE5000000CD52889CC3 > = BulletParameters_MeleeWeapon
+		myVersionInfoConditions < uid=D6AA725759CD2AE5000000CE9C30AC90 > = VER_Retail
+	}
 }
 
